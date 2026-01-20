@@ -1,0 +1,29 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.vasya {
+  background-image: url("https://assets.epuzzle.info/puzzle/119/300/original.jpg");
+  background-size: cover;
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+}
+
+.gulay {
+  width: 20px;
+  height: 5px;
+  background-color: red;
+  position: absolute;
+  transform: translate(-50%) rotate(45deg);
+}
+
+.gulay::before {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 5px;
+  background-color: red;
+  transform: rotate(-90deg);
+}
